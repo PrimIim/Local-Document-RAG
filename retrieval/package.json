@@ -1,5 +1,5 @@
 {
-  "name": "rubin-rag-retrieval",
+  "name": "local-document-rag-retrieval",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
