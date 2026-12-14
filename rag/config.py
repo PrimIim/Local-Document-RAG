@@ -3,7 +3,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_SHA256 = '950f4a8e5e19477a6d3c26d2f162233c20002c601f75e4b002e3239997821167'
-MODEL_ALIAS = 'rubin-bge-m3-q8'
+MODEL_ALIAS = 'local-bge-m3-q8'
 MODEL_ID = 'bge-m3-Q8_0:' + MODEL_SHA256 + ':cls:8192'
 
 
