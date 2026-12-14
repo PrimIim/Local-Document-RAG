@@ -1,0 +1,14 @@
+{
+  "documents_dir": "documents",
+  "data_dir": "data",
+  "model_path": "models/bge-m3-Q8_0.gguf",
+  "llama_server_path": "runtime/llama/llama-server.exe",
+  "node_path": "runtime/node/node.exe",
+  "embedding_port": 18090,
+  "gpu_layers": 0,
+  "startup_timeout": 180,
+  "request_timeout": 120,
+  "top_k": 5,
+  "min_score": 0.3,
+  "retrieval_profile": "structured"
+}

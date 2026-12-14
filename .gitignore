@@ -1,0 +1,18 @@
+# User data and downloaded binaries must not be published with the source.
+/documents/*
+!/documents/.gitkeep
+/data/*
+!/data/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/models/*
+!/models/.gitkeep
+/runtime/*
+!/runtime/.gitkeep
+/downloads/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+*.log

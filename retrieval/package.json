@@ -1,0 +1,8 @@
+{
+  "name": "rubin-rag-retrieval",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": { "build": "tsc --noEmit && node ../scripts/build-retrieval.cjs", "test": "node ../tests/retrieval.cjs" },
+  "devDependencies": { "typescript": "5.6.3" }
+}
