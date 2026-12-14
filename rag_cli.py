@@ -12,7 +12,7 @@ def main():
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, 'reconfigure'):
             stream.reconfigure(encoding='utf-8')
-    parser = argparse.ArgumentParser(description='RubinAI standalone RAG')
+    parser = argparse.ArgumentParser(description='Local Document RAG by PrimlimStudio')
     parser.add_argument('--config', help='Path to config.json (paths are relative to that file)')
     commands = parser.add_subparsers(dest='command', required=True)
     for name in ('chunk', 'index', 'build', 'doctor'):

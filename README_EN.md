@@ -2,7 +2,7 @@
 
 [Документация на русском](README_RU.md)
 
-A standalone local document retrieval module extracted from RubinAI. It extracts text and tables, chunks documents, builds a BGE-M3 vector index, and returns relevant passages with source filenames and page ranges. It runs independently of the original application's UI and accounts. No subject-specific vocabularies are included; bring your own documents.
+A standalone local document retrieval module by PrimlimStudio. It extracts text and tables, chunks documents, builds a BGE-M3 vector index, and returns relevant passages with source filenames and page ranges. It runs independently of the original application's UI and accounts. No subject-specific vocabularies are included; bring your own documents.
 
 **Quick start:** extract the archive → run `01_INSTALL.bat` → place documents in `documents` → run `05_REBUILD_ALL.bat` → run `04_SEARCH.bat`.
 
